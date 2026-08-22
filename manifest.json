@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bvr.todoist",
+  "name": "Todoist",
+  "version": "0.1.0",
+  "author": "BVR Code",
+  "license": "MIT",
+  "description": "Today and the next seven days of Todoist tasks in the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "activation": "on-demand",
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Todoist",
+    "description": "Show Todoist tasks due today and during the next seven days.",
+    "category": "Productivity",
+    "aliases": [
+      "tasks",
+      "todos"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalMinutes": 5
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalMinutes",
+        "type": "integer",
+        "label": "Refresh interval (minutes)",
+        "min": 1,
+        "max": 60,
+        "step": 1,
+        "defaultValue": 5
+      }
+    ]
+  }
+}
